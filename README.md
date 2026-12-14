@@ -11,6 +11,15 @@ CheckMate does not hand down verdicts. It shows the full picture so readers can 
 
 > Year-long university project. The VISION video and mockups use a fictional example.
 
+## Project timeline
+
+| Semester | Focus | What is produced |
+|----------|-------|------------------|
+| **A** – Requirements & design | No code yet | Vision, user stories with acceptance criteria, research of existing tools and technologies, architecture, data model, UI design, risk analysis, test plan, plan for semester B |
+| **B** – Implementation | Building the product | Code for the user stories (MVP first), running the test plan, final demo |
+
+In Jira, semester A work has the label `semester-a` and the implementation backlog has `semester-b`.
+
 ## Main flow
 
 | Step | Screen | What happens |
@@ -24,11 +33,15 @@ CheckMate does not hand down verdicts. It shows the full picture so readers can 
 ## Repository structure
 
 ```
-docs/            Project documents (vision, architecture, decisions)
-  vision/        VISION materials
-frontend/        Web client
-backend/         API server
-pipeline/        Processing pipeline
+docs/            Project documents – semester A
+  vision/          VISION materials
+  requirements/    User stories, requirements
+  design/          Architecture, data model, UI design
+  test-plan/       Test plan and test cases
+  meetings/        Meeting notes (also logged in Jira)
+frontend/        Web client – semester B
+backend/         API server – semester B
+pipeline/        Processing pipeline – semester B
   ingestion/       Fetch videos, articles and posts
   transcription/   Speech-to-text for video and audio
   claims/          Claim detection and classification
