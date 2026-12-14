@@ -39,7 +39,12 @@ tests/           Automated tests
 
 ## Project management
 
-Work is tracked in Jira (project key `SCRUM`). Reference the issue key in branch names and commit messages, for example:
+Work is tracked in Jira: [Project CheckMate](https://leonidltalis.atlassian.net/jira/software/projects/SCRUM) (key `SCRUM`).
+
+- **Epics** group the work by product area; **user stories** (`US-01` … `US-18`, label `user-story`) carry acceptance criteria that feed the test plan.
+- Team meetings, decisions and rejected ideas are logged as issues with the labels `meeting`, `decision` and `rejected-idea`.
+
+ Reference the issue key in branch names and commit messages, for example:
 
 ```
 git checkout -b SCRUM-12-claim-detection
